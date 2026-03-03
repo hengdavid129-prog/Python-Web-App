@@ -21,10 +21,26 @@ print(user)
 
 # how to remove it
 
-removedValue = user.pop("username")
-print(removedValue)
-print(user)
+# removedValue = user.pop("username")
+# print(removedValue)
+# print(user)
 
-removedValue = user.popitem()
-print(removedValue)
-print(user)
+# removedValue = user.popitem()
+# print(removedValue)
+# print(user)
+
+# How to iterate over dictionaries
+
+# Looping through
+for key in user:
+    print(f'Key is {key} Value is {user[key]}')
+
+# Looping through items can get both key, value from item inside dictionary
+print("-____________________________________")
+for key, val in user.items():
+    print(f'Key is {key} Value is {val}')
+
+# Looping through dict using only value
+print("-____________________________________")
+for val in user.values():
+    print(f'Value is {val}')
